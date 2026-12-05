@@ -498,7 +498,7 @@ wheels = [
 
 [[package]]
 name = "mypv-elwa-prometheus-exporter"
-version = "0.1.7"
+version = "0.1.8"
 source = { editable = "." }
 dependencies = [
     { name = "prometheus-client" },

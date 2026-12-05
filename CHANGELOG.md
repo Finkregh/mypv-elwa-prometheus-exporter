@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [0.1.8](https://https://git.h.oluflorenzen.de/finkregh/mypv-ac-elwa-exporter/compare/7c3c0d80883c3469abfe790dea88ffec9771cfab..0.1.8) - 2026-12-05
+#### Miscellaneous Chores
+- (**deps**) update all dependencies - ([7c3c0d8](https://https://git.h.oluflorenzen.de/finkregh/mypv-ac-elwa-exporter/commit/7c3c0d80883c3469abfe790dea88ffec9771cfab)) - Renovate Bot
+
+- - -
+
 ## [0.1.7](https://https://git.h.oluflorenzen.de/finkregh/mypv-ac-elwa-exporter/compare/e5517897fa88f5f8311c29d1b2ba73d74152f897..0.1.7) - 2026-11-25
 #### Miscellaneous Chores
 - (**deps**) update all dependencies - ([e551789](https://https://git.h.oluflorenzen.de/finkregh/mypv-ac-elwa-exporter/commit/e5517897fa88f5f8311c29d1b2ba73d74152f897)) - Renovate Bot
